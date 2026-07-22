@@ -1,0 +1,17 @@
+name: tanzania_locations
+description: A comprehensive package for Tanzania administrative locations. Provides structured data and search capabilities for all 31 regions, districts, wards, and streets across Tanzania.
+version: 0.1.0
+homepage: https://github.com/NuhuWambali/tanzania_locations
+repository: https://github.com/NuhuWambali/tanzania_locations.git
+issue_tracker: https://github.com/NuhuWambali/tanzania_locations/issues
+documentation: https://github.com/NuhuWambali/tanzania_locations/tree/main/doc
+license: MIT
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  collection: ^1.18.0
+
+dev_dependencies:
+  test: ^1.24.0
